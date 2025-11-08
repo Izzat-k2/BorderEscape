@@ -1,0 +1,1800 @@
+Using pre-set license
+Built from '2022.3/staging' branch; Version is '2022.3.26f1 (ec6cd8118806) revision 15494360'; Using compiler version '192829333'; Build Type 'Release'
+OS: 'Windows 10  (10.0.19045) 64bit Professional' Language: 'en' Physical Memory: 12171 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\2022.3.26f1-x86_64\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker0
+-projectPath
+C:/Users/Izzat/Desktop/New folder (2)/BorderEscape-master
+-logFile
+Logs/AssetImportWorker0.log
+-srvPort
+51106
+Successfully changed project path to: C:/Users/Izzat/Desktop/New folder (2)/BorderEscape-master
+C:/Users/Izzat/Desktop/New folder (2)/BorderEscape-master
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [40272] Host "[IP] 192.168.126.1 [Port] 0 [Flags] 2 [Guid] 3610079254 [EditorId] 3610079254 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-U21248I) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
+
+Player connection [40272] Host "[IP] 192.168.126.1 [Port] 0 [Flags] 2 [Guid] 3610079254 [EditorId] 3610079254 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-U21248I) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
+
+[Physics::Module] Initialized MultithreadedJobDispatcher with 7 workers.
+Refreshing native plugins compatible for Editor in 355.05 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2022.3.26f1 (ec6cd8118806)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2022.3.26f1-x86_64/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/Izzat/Desktop/New folder (2)/BorderEscape-master/Assets
+GfxDevice: creating device client; threaded=0; jobified=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.0]
+    Renderer: NVIDIA GeForce MX130 (ID=0x174d)
+    Vendor:   NVIDIA
+    VRAM:     2010 MB
+    Driver:   30.0.15.1169
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2022.3.26f1-x86_64/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2022.3.26f1-x86_64/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/2022.3.26f1-x86_64/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56864
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.26f1-x86_64/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.26f1-x86_64/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.26f1-x86_64/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.029103 seconds.
+- Loaded All Assemblies, in  0.807 seconds
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Android Extension - Scanning For ADB Devices 563 ms
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.258 seconds
+Domain Reload Profiling: 2063ms
+	BeginReloadAssembly (232ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (2ms)
+	RebuildCommonClasses (77ms)
+	RebuildNativeTypeToScriptingClass (24ms)
+	initialDomainReloadingComplete (136ms)
+	LoadAllAssembliesAndSetupDomain (334ms)
+		LoadAssemblies (229ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (329ms)
+			TypeCache.Refresh (327ms)
+				TypeCache.ScanAssembly (299ms)
+			ScanForSourceGeneratedMonoScriptInfo (1ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (1259ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1144ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (788ms)
+			SetLoadedEditorAssemblies (8ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (5ms)
+			ProcessInitializeOnLoadAttributes (245ms)
+			ProcessInitializeOnLoadMethodAttributes (98ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  4.550 seconds
+Refreshing native plugins compatible for Editor in 20.90 ms, found 2 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.489 seconds
+Domain Reload Profiling: 6030ms
+	BeginReloadAssembly (300ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (9ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (44ms)
+	RebuildCommonClasses (77ms)
+	RebuildNativeTypeToScriptingClass (32ms)
+	initialDomainReloadingComplete (90ms)
+	LoadAllAssembliesAndSetupDomain (4042ms)
+		LoadAssemblies (3910ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (311ms)
+			TypeCache.Refresh (261ms)
+				TypeCache.ScanAssembly (221ms)
+			ScanForSourceGeneratedMonoScriptInfo (40ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (1489ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1150ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (52ms)
+			SetLoadedEditorAssemblies (5ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (138ms)
+			ProcessInitializeOnLoadAttributes (578ms)
+			ProcessInitializeOnLoadMethodAttributes (361ms)
+			AfterProcessingInitializeOnLoad (15ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (12ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.07 seconds
+Refreshing native plugins compatible for Editor in 22.86 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2730 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 66 unused Assets / (72.3 KB). Loaded Objects now: 3175.
+Memory consumption went from 130.4 MB to 130.4 MB.
+Total: 13.610200 ms (FindLiveObjects: 0.314400 ms CreateObjectMapping: 0.286400 ms MarkObjects: 12.787200 ms  DeleteObjects: 0.220600 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+========================================================================
+Received Import Request.
+  Time since last request: 244824.249941 seconds.
+  path: Assets/SoundTrack/Osipov State Russian Folk Orchestra,Vitaly Gnutov - Kamarinskaya (mp3cut.net).mp3
+  artifactKey: Guid(c58ccc0e2276830408df190aab301d1f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoundTrack/Osipov State Russian Folk Orchestra,Vitaly Gnutov - Kamarinskaya (mp3cut.net).mp3 using Guid(c58ccc0e2276830408df190aab301d1f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'afbb7d07df0ae0084b6a01a55ea2d022') in 1.268270 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/Prefabs/Track1 (4).prefab
+  artifactKey: Guid(88ea2f5dbe3dcc844a74726189c0fd45) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Prefabs/Track1 (4).prefab using Guid(88ea2f5dbe3dcc844a74726189c0fd45) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'ed1021af2ea3cfaa9ac901bdf3d29504') in 0.261752 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3504
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/_TerrainAutoUpgrade/layer_Leaves_02Leaves_normals_01b3407d0e55802f81.terrainlayer
+  artifactKey: Guid(d8281e775b463b84ebe3ddedc484f256) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/_TerrainAutoUpgrade/layer_Leaves_02Leaves_normals_01b3407d0e55802f81.terrainlayer using Guid(d8281e775b463b84ebe3ddedc484f256) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'be6c2af318294598115d80f133390a27') in 0.086736 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000059 seconds.
+  path: Assets/UI/close.png
+  artifactKey: Guid(aee3c373494f0de48a38e8b8b65709a5) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/UI/close.png using Guid(aee3c373494f0de48a38e8b8b65709a5) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'd46deafac70e515265de7c06e5d18689') in 0.139303 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Scenes/menu.unity
+  artifactKey: Guid(dce6decc3ae40c14389adade6e675d3b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Scenes/menu.unity using Guid(dce6decc3ae40c14389adade6e675d3b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '967a9d8cf7825470932578dededce3b0') in 0.024201 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/PolygonNature/Materials/PolygonNature_Tree_Trunk.mat
+  artifactKey: Guid(9815abc3682332c43bb766decd901afb) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Materials/PolygonNature_Tree_Trunk.mat using Guid(9815abc3682332c43bb766decd901afb) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'f355b9031601c8ae93a3dbae1a0375ef') in 0.072274 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Prefabs/Side.prefab
+  artifactKey: Guid(022c44e665bac384a96f9e00963dc126) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Prefabs/Side.prefab using Guid(022c44e665bac384a96f9e00963dc126) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '441890c108cb59ce3da9cdf13c0127da') in 0.070409 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/SoundTrack/Traditional Arrangement - Traditional Arrangement： ＂Moonshine＂.mp3
+  artifactKey: Guid(8f425f30fe727954cb94e3f8b29d9365) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoundTrack/Traditional Arrangement - Traditional Arrangement： ＂Moonshine＂.mp3 using Guid(8f425f30fe727954cb94e3f8b29d9365) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '473dd7ba676ac06d43b659a6a9ee7a05') in 1.388989 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/AnimatorController/SimpleAnimations.controller
+  artifactKey: Guid(f297797635a2b7445ad2ea55cec7353b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/AnimatorController/SimpleAnimations.controller using Guid(f297797635a2b7445ad2ea55cec7353b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'acab748ca84833336346089964f09d50') in 0.035625 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 34
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/PolygonNature/Models/River_Plane_WaterFall_01.fbx
+  artifactKey: Guid(8fb96ca5800b96747b8f0df3bb17151c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/River_Plane_WaterFall_01.fbx using Guid(8fb96ca5800b96747b8f0df3bb17151c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'bd84fb939bcb45ccd4938f56f3da03d9') in 0.091499 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Prefabs/Track1 (2).prefab
+  artifactKey: Guid(2dfe26d8426e02247b6be76e9b9c3c3d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Prefabs/Track1 (2).prefab using Guid(2dfe26d8426e02247b6be76e9b9c3c3d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '8edb8334d87b9706273eddf61a5c13a0') in 0.118695 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3210
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/_TerrainAutoUpgrade/layer_Sand_DesertBaseGrass_normals2023054508611406.terrainlayer
+  artifactKey: Guid(c39c4e834faae644d943f0e381330d97) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/_TerrainAutoUpgrade/layer_Sand_DesertBaseGrass_normals2023054508611406.terrainlayer using Guid(c39c4e834faae644d943f0e381330d97) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'ad2e93dc6099ab4a4c4841328df99752') in 0.075240 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/3.jpg
+  artifactKey: Guid(c003b841913e42a4880f78dc80ddaceb) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/3.jpg using Guid(c003b841913e42a4880f78dc80ddaceb) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '856b6d9ba9c91b4f1bf2af912a14219a') in 0.035513 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Prefabs/Track1 (3).prefab
+  artifactKey: Guid(71cdf34aaaf407a42b16286679bcfe1c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Prefabs/Track1 (3).prefab using Guid(71cdf34aaaf407a42b16286679bcfe1c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '4c89df9f8d2f91d525f84b4e143126ee') in 0.161692 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3207
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/UI/btn.png
+  artifactKey: Guid(4abf0535fdc18e74eb72104f840d65c3) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/UI/btn.png using Guid(4abf0535fdc18e74eb72104f840d65c3) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '76bceb9552345c147582d74a8315d15e') in 0.085264 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000255 seconds.
+  path: Assets/PolygonNature/Models/SM_Plant_Hedge_Bush_01.fbx
+  artifactKey: Guid(ee546736cc786ad4296c2af1a106cef8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Plant_Hedge_Bush_01.fbx using Guid(ee546736cc786ad4296c2af1a106cef8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '097ad7f5e25443088d4bafe84d1eb75f') in 0.109410 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/PolygonNature/Models/SM_Plant_Flowers_01.fbx
+  artifactKey: Guid(e83d1cd6063c4a74da2bdf940667e7a9) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Plant_Flowers_01.fbx using Guid(e83d1cd6063c4a74da2bdf940667e7a9) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '334e6f5ea52171f4f126d59a7167ed67') in 0.075963 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/PolygonNature/Models/SM_Plant_Fern_03.fbx
+  artifactKey: Guid(671759ce20912384fb0d81c446dae428) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Plant_Fern_03.fbx using Guid(671759ce20912384fb0d81c446dae428) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'cdb04b725c48b0422ddaa4ca7df47161') in 0.069651 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/PolygonNature/Models/SM_Plant_Reeds_01.fbx
+  artifactKey: Guid(3665c5ed8ec3933439f89202cc837da2) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Plant_Reeds_01.fbx using Guid(3665c5ed8ec3933439f89202cc837da2) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '8c9f16b8f514bc95784bc6a19b576120') in 0.077674 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/PolygonNature/Models/SM_Plant_Bush_Leaves_01.fbx
+  artifactKey: Guid(d37252cbe4c33f74eb0e5a7047a99984) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Plant_Bush_Leaves_01.fbx using Guid(d37252cbe4c33f74eb0e5a7047a99984) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '52e958e8e115d6dcdcf37d269152b045') in 0.057398 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/PolygonNature/Models/SM_Plant_Bush_Leaves_03.fbx
+  artifactKey: Guid(e67808c45fb2c9b4082c017703988ca7) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Plant_Bush_Leaves_03.fbx using Guid(e67808c45fb2c9b4082c017703988ca7) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'dcd03bc53e91014cd358798dafbf5944') in 0.067659 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/PolygonNature/Models/SM_Plant_Fern_Leaves_02.fbx
+  artifactKey: Guid(fc2b594df271f524abc9a7e6cc552e6e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Plant_Fern_Leaves_02.fbx using Guid(fc2b594df271f524abc9a7e6cc552e6e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '609fbe4671e0ce097f507fd3ca3a9864') in 0.055154 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Prefabs/Track7.prefab
+  artifactKey: Guid(99b5c8477406fe6498932f14d5c7e1e1) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Prefabs/Track7.prefab using Guid(99b5c8477406fe6498932f14d5c7e1e1) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '19469ed038c6bfc3b634eb7902fdddaf') in 0.037147 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 284
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Materials/wood.mat
+  artifactKey: Guid(d4cb0d7df025beb4d86c7980ca9d571d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Materials/wood.mat using Guid(d4cb0d7df025beb4d86c7980ca9d571d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'ecc2177801a9381df96fbb206ebfbb84') in 0.100150 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Prefabs/Track5.prefab
+  artifactKey: Guid(16bf5c6a5aaaaf6429804ece9c46939b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Prefabs/Track5.prefab using Guid(16bf5c6a5aaaaf6429804ece9c46939b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'e4c887767fbda611689b47434cdb3fd3') in 0.043547 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 250
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/PolygonNature/Models/SM_Plant_06.fbx
+  artifactKey: Guid(57684d6caeceab8429eabc79be905a19) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Plant_06.fbx using Guid(57684d6caeceab8429eabc79be905a19) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'bf7ef61974c69d57e43845c9350305b2') in 0.071942 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Prefabs/Track2.prefab
+  artifactKey: Guid(4a22fea38f02e914c8ea9f1cf505128e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Prefabs/Track2.prefab using Guid(4a22fea38f02e914c8ea9f1cf505128e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'a11727c4b11c5d40ce811d6c92ed01fd') in 0.060169 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 270
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/PolygonNature/Models/SM_Plant_Mushrooms_06.fbx
+  artifactKey: Guid(ddfbc2a5e0f1b9b4489ab4eb2231baa9) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Plant_Mushrooms_06.fbx using Guid(ddfbc2a5e0f1b9b4489ab4eb2231baa9) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '1ccf3845ce21e51f45db79af8cdb50a3') in 0.132828 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/_TerrainAutoUpgrade/layer_Grass_02BaseGrass_normals2023054508611406.terrainlayer
+  artifactKey: Guid(90ac6708e00b3194d850e904ff35abaa) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/_TerrainAutoUpgrade/layer_Grass_02BaseGrass_normals2023054508611406.terrainlayer using Guid(90ac6708e00b3194d850e904ff35abaa) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '49900a831f92ce82586db29c34a71080') in 0.100686 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/PolygonNature/Models/SM_Plant_Grass_03.fbx
+  artifactKey: Guid(7e1b397e929b5ca47a0fe4a47a194336) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Plant_Grass_03.fbx using Guid(7e1b397e929b5ca47a0fe4a47a194336) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '221b2b69de77d5d0f8ba055e613ebb1d') in 0.093893 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/PolygonNature/Materials/PolygonNature_Tree.mat
+  artifactKey: Guid(f717718d04aa0e74f81e601a75507faa) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Materials/PolygonNature_Tree.mat using Guid(f717718d04aa0e74f81e601a75507faa) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '8102d506989ae22c1e70a03df66df93f') in 0.064178 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000090 seconds.
+  path: Assets/Prefabs/HighWall.prefab
+  artifactKey: Guid(a2c06feedc7fd434f9aa54c5c7ca925a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Prefabs/HighWall.prefab using Guid(a2c06feedc7fd434f9aa54c5c7ca925a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'ebc01f6d79be52ee52fcfd338fc77a01') in 0.065034 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/_TerrainAutoUpgrade/layer_SnowGrassHigherDetail_normalsb8875f45e9c15431.terrainlayer
+  artifactKey: Guid(ed5036690704ccf4a9ad75d8819a79e6) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/_TerrainAutoUpgrade/layer_SnowGrassHigherDetail_normalsb8875f45e9c15431.terrainlayer using Guid(ed5036690704ccf4a9ad75d8819a79e6) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '9430e1ac287365051d689de1612701cb') in 0.093256 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/_TerrainAutoUpgrade/layer_GrassBaseGrass_normals2023054508611406.terrainlayer
+  artifactKey: Guid(2c4555afe6f324a469b8e1acadd41c8d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/_TerrainAutoUpgrade/layer_GrassBaseGrass_normals2023054508611406.terrainlayer using Guid(2c4555afe6f324a469b8e1acadd41c8d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '7a5a5364410c427495dcfe503301231d') in 0.092903 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/PolygonNature/Models/SM_Plant_PurpleFlower_01.fbx
+  artifactKey: Guid(c993007ad8caaf84cb1eec69a4cf3a59) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Plant_PurpleFlower_01.fbx using Guid(c993007ad8caaf84cb1eec69a4cf3a59) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'f0bc1128519deefc98b392ce57877a2d') in 0.066111 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/1.jpg
+  artifactKey: Guid(924a9e152f973f14d83ece473d6c0b02) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/1.jpg using Guid(924a9e152f973f14d83ece473d6c0b02) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'fadb3d59249034deaf953f4890ea6d0d') in 0.042718 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/PolygonNature/Models/SM_Plant_Bush_02.fbx
+  artifactKey: Guid(398276c588eb87148954cda781830ac3) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Plant_Bush_02.fbx using Guid(398276c588eb87148954cda781830ac3) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'ead5165864478f25da3a4e0f894caf91') in 0.071061 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Standard Assets/KinectVisualGestureBuilderSpecialCases.cs
+  artifactKey: Guid(3724c37dbb7c05342871b72b791cf83c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Standard Assets/KinectVisualGestureBuilderSpecialCases.cs using Guid(3724c37dbb7c05342871b72b791cf83c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '7aba37b900cd7d8d9b389752125fa288') in 0.033961 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/PolygonNature/Models/SM_Plant_Grass_02.fbx
+  artifactKey: Guid(79fa8a96aca863a4a94a9bbf601cf64f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Plant_Grass_02.fbx using Guid(79fa8a96aca863a4a94a9bbf601cf64f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'f901c9d9bb717d494be5608ac0b0e312') in 0.068639 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/PolygonNature/Polygon_Nature_Post_Profile_v1.asset
+  artifactKey: Guid(03fd85ea9b5235842bd24ed206052f7e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Polygon_Nature_Post_Profile_v1.asset using Guid(03fd85ea9b5235842bd24ed206052f7e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'e611e3134d9cffe69e1848706e1a69a6') in 0.046360 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Prefabs/Ground.prefab
+  artifactKey: Guid(c2dfccdc389b80442a4a303e382b920b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Prefabs/Ground.prefab using Guid(c2dfccdc389b80442a4a303e382b920b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '9adb52bf7c0919ff688cd8e891f50972') in 0.051472 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 19
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Scripts/KinectManager.cs
+  artifactKey: Guid(6b531f336dfee5f438f94ed501caefc7) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Scripts/KinectManager.cs using Guid(6b531f336dfee5f438f94ed501caefc7) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '32285ae77a63e2e304807afbbf88576f') in 0.029269 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/Standard Assets/INativeWrapper.cs
+  artifactKey: Guid(bc7151eb574c3c243b7bd674b0816c30) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Standard Assets/INativeWrapper.cs using Guid(bc7151eb574c3c243b7bd674b0816c30) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'f21e0724eb4bf57de834ac5d88adae82') in 0.027400 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/_TerrainAutoUpgrade/layer_Leaves_03Leaves_normals_01b3407d0e55802f81.terrainlayer
+  artifactKey: Guid(66ecf7e8b4ce26248b41be9241d5271a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/_TerrainAutoUpgrade/layer_Leaves_03Leaves_normals_01b3407d0e55802f81.terrainlayer using Guid(66ecf7e8b4ce26248b41be9241d5271a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'f3bcf5d8dfbfb607269e8e8ce7c3c6e6') in 0.076279 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Standard Assets/NativeWrapper.cs
+  artifactKey: Guid(a320e53ee40b91b4b8ab1668d885a386) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Standard Assets/NativeWrapper.cs using Guid(a320e53ee40b91b4b8ab1668d885a386) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'd2b8f8ef62e62f67d1995bf86ffbdf00') in 0.028529 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/PolygonNature/Models/SM_Plant_Undergrowth_01.fbx
+  artifactKey: Guid(5c7219426d192dc43a8c134b9d36bb9d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Plant_Undergrowth_01.fbx using Guid(5c7219426d192dc43a8c134b9d36bb9d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '6ac9f8268f4e767826cdf0d7f67582bc') in 0.067907 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/PolygonNature/Models/SM_Plant_02.fbx
+  artifactKey: Guid(26bfe0f4a06de514b96048409dc5f4de) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Plant_02.fbx using Guid(26bfe0f4a06de514b96048409dc5f4de) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '91c77f008021d229d7018d84cae739db') in 0.056982 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Standard Assets/KinectFaceSpecialCases.cs
+  artifactKey: Guid(7785145a24dddb2499dd2665acea482c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Standard Assets/KinectFaceSpecialCases.cs using Guid(7785145a24dddb2499dd2665acea482c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '8ba74d46605678a0c4912acd1637ee97') in 0.028491 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Standard Assets/KinectSpecialCases.cs
+  artifactKey: Guid(e56fcb2af6358de459c525f1417ddf26) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Standard Assets/KinectSpecialCases.cs using Guid(e56fcb2af6358de459c525f1417ddf26) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '9e00e393ef462b8a1fb5903b13898ca7') in 0.030381 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/_TerrainAutoUpgrade/layer_Pebbles_SandPebbles_normalsb8875f45e9c15431.terrainlayer
+  artifactKey: Guid(a155ff9e5738d254ea93895d94b89450) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/_TerrainAutoUpgrade/layer_Pebbles_SandPebbles_normalsb8875f45e9c15431.terrainlayer using Guid(a155ff9e5738d254ea93895d94b89450) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'a873890a41e8711389ce886b3241a697') in 0.065873 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/UI/pause.png
+  artifactKey: Guid(31bad61f4cdcc864492a1c368b6efe12) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/UI/pause.png using Guid(31bad61f4cdcc864492a1c368b6efe12) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'a1a72f43ecece2f881df90f6feff1ad5') in 0.051442 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/UI/title.png
+  artifactKey: Guid(a584f5b8e69788449bf90647c588fcaa) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/UI/title.png using Guid(a584f5b8e69788449bf90647c588fcaa) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '11162bb677079882b2c96c823cb77761') in 0.075982 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/PolygonNature/Models/SM_Prop_Fence_02.fbx
+  artifactKey: Guid(43810eea11eb09941aa983e10f798868) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Prop_Fence_02.fbx using Guid(43810eea11eb09941aa983e10f798868) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '2efad652dfb025f8042314651851d6ea') in 0.069485 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/PolygonNature/Models/SM_Rock_Pile_05.fbx
+  artifactKey: Guid(7de7a55808b4b6748ba5bc71671fc4c7) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Rock_Pile_05.fbx using Guid(7de7a55808b4b6748ba5bc71671fc4c7) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '1cf48d19fe3d2cac18cea819f0b1c678') in 0.066386 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/PolygonNature/Models/SM_Rock_01.fbx
+  artifactKey: Guid(047fc1cd24ff3e945872c4f22e03d106) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Rock_01.fbx using Guid(047fc1cd24ff3e945872c4f22e03d106) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '5b41cfc50cf9dd816d5bb426cfe058db') in 0.056747 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/PolygonNature/Models/SM_Rock_Cluster_Large_06.fbx
+  artifactKey: Guid(cc7c2513c76dcff4b998b3eca14b8c78) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Rock_Cluster_Large_06.fbx using Guid(cc7c2513c76dcff4b998b3eca14b8c78) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '805c4ee77d54578f12a550e009e31f17') in 0.070844 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/PolygonNature/Models/SM_Rock_Tile_02.fbx
+  artifactKey: Guid(9e603b22215e1374eb7ce95c1e24c1ff) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Rock_Tile_02.fbx using Guid(9e603b22215e1374eb7ce95c1e24c1ff) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'fc3b6b1ceafa9ad2fcee2049f87b1a3d') in 0.068092 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/PolygonNature/Models/SM_Prop_Pillar_Arch_Broken_01.fbx
+  artifactKey: Guid(f80411b1f1ea1324d971cbd045211c88) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Prop_Pillar_Arch_Broken_01.fbx using Guid(f80411b1f1ea1324d971cbd045211c88) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'faf8a6cebf9f5d10f170ee3522f1672d') in 0.152932 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000348 seconds.
+  path: Assets/PolygonNature/Models/SM_Prop_Skull_01.fbx
+  artifactKey: Guid(e0e70154270f06546bfa91da764e9a44) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Prop_Skull_01.fbx using Guid(e0e70154270f06546bfa91da764e9a44) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '95ddfce7338d4e7b83e3a4c66b6f2b6a') in 0.130607 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/PolygonNature/Models/SM_Rock_CaveEntrance_01.fbx
+  artifactKey: Guid(ea9e10fe64485874db99c58690c6955c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Rock_CaveEntrance_01.fbx using Guid(ea9e10fe64485874db99c58690c6955c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '723f76be3f82aaf90cbfb735d15d1c77') in 0.099791 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/PolygonNature/Models/SM_Prop_StoneWall_01.fbx
+  artifactKey: Guid(83566b3fe600f364daa9d18fd667ea7f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Prop_StoneWall_01.fbx using Guid(83566b3fe600f364daa9d18fd667ea7f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'c1030cccae3f616b3656a222dea503b5') in 0.080525 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/PolygonNature/Models/SM_Prop_Brick_01.fbx
+  artifactKey: Guid(a27c942c1b099cd489a868376cef00b1) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Prop_Brick_01.fbx using Guid(a27c942c1b099cd489a868376cef00b1) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '9bbfc322ded1f8f71bd12a1935da33f2') in 0.079825 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/PolygonNature/Models/SM_Prop_Chest_Wood_01.fbx
+  artifactKey: Guid(51144326d8d668848b7cb552ddb441a0) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Prop_Chest_Wood_01.fbx using Guid(51144326d8d668848b7cb552ddb441a0) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'f0f47d1a1f8e2022e523769f638afeff') in 0.071381 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/PolygonNature/Models/SM_Prop_Pillar_Arch_Broken_02.fbx
+  artifactKey: Guid(a7cc4f8c296719d44bddc8af9f99130f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Prop_Pillar_Arch_Broken_02.fbx using Guid(a7cc4f8c296719d44bddc8af9f99130f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '35b193b3c2eca4a603519edf7d84f7d5') in 0.063093 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/PolygonNature/Models/SM_Prop_Bridge_Curved_01.fbx
+  artifactKey: Guid(6d0246924bf2bfd4583cbe081c6d5ea6) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Prop_Bridge_Curved_01.fbx using Guid(6d0246924bf2bfd4583cbe081c6d5ea6) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'e838c6f81290815a6ecec4ba61962c3d') in 0.064149 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/PolygonNature/Models/SM_Prop_Pillar_Broken_02.fbx
+  artifactKey: Guid(29068a3cbe15d25478a16c57648abb86) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Prop_Pillar_Broken_02.fbx using Guid(29068a3cbe15d25478a16c57648abb86) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '6e43feca9670bf49d305ecee77ad5564') in 0.065443 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/PolygonNature/Models/SM_Rock_Wall_01.fbx
+  artifactKey: Guid(0426df7c18a77a045921f3397416efa8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Rock_Wall_01.fbx using Guid(0426df7c18a77a045921f3397416efa8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '106bef6703867f35d157cee620a8f2fe') in 0.084452 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/PolygonNature/Models/SM_Prop_Cloud_03.fbx
+  artifactKey: Guid(11aaf81426f3aa34cb4e33facd95375e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Prop_Cloud_03.fbx using Guid(11aaf81426f3aa34cb4e33facd95375e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'a927c92dcd89734c40ca133601c1843d') in 0.084659 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000082 seconds.
+  path: Assets/PolygonNature/Models/SM_Rock_CaveInterior_02.fbx
+  artifactKey: Guid(d9847236eb9090e41b3979ea23a4ec42) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Rock_CaveInterior_02.fbx using Guid(d9847236eb9090e41b3979ea23a4ec42) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '0087984ecfb23be8809e1d1ffce03ae3') in 0.071621 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/PolygonNature/Models/SM_Rock_03.fbx
+  artifactKey: Guid(72c76c06f54ca2e4aadfb83286408b54) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Rock_03.fbx using Guid(72c76c06f54ca2e4aadfb83286408b54) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'a7fdfc3dea7f3783325efe9f4bc3b809') in 0.153380 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/PolygonNature/Models/SM_Prop_Cloud_02.fbx
+  artifactKey: Guid(db2a2077dfe4333478775b28868c636f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Prop_Cloud_02.fbx using Guid(db2a2077dfe4333478775b28868c636f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'f6178a44ca6bc28b7e2560b885168644') in 0.095971 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000058 seconds.
+  path: Assets/PolygonNature/Models/SM_Rock_CaveEntrance_02.fbx
+  artifactKey: Guid(65d06d193475f034b9b24dfb94bf888f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Rock_CaveEntrance_02.fbx using Guid(65d06d193475f034b9b24dfb94bf888f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'ed52ce1eeefae40ca9d9dc90588bd9e0') in 0.108600 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/PolygonNature/Models/SM_Rock_Cluster_Large_03.fbx
+  artifactKey: Guid(690f3b5126e54a74eac23b9a0a34160d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Rock_Cluster_Large_03.fbx using Guid(690f3b5126e54a74eac23b9a0a34160d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'b26c3a5dff5146ad63e6285299f04d7e') in 0.098007 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/PolygonNature/Models/SM_Rock_Tile_01.fbx
+  artifactKey: Guid(e1cf6207e9b97cb44b89ebedab2b0000) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Rock_Tile_01.fbx using Guid(e1cf6207e9b97cb44b89ebedab2b0000) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'b68a99cb7fe83429a264f97d85384ab5') in 0.082844 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/PolygonNature/Models/SM_Prop_Grave_03.fbx
+  artifactKey: Guid(9e25f7064589c174f95fda217870296f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Prop_Grave_03.fbx using Guid(9e25f7064589c174f95fda217870296f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '6e435d2021eee04f102dce11a2fbd7c9') in 0.061053 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/PolygonNature/Models/SM_Rock_Cluster_Large_05.fbx
+  artifactKey: Guid(f2ad3ca5eab9f924a9f8ff4f947b51c4) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Rock_Cluster_Large_05.fbx using Guid(f2ad3ca5eab9f924a9f8ff4f947b51c4) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '194ee629a7e1a6bbf44a756f6fc48aea') in 0.074946 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/PolygonNature/Models/SM_Prop_StoneWall_03.fbx
+  artifactKey: Guid(efed596a94373ce4b9a57c826076ca39) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Prop_StoneWall_03.fbx using Guid(efed596a94373ce4b9a57c826076ca39) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '3695cbb077702055280e26ea32f955c9') in 0.066065 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/PolygonNature/Models/SM_Rock_02.fbx
+  artifactKey: Guid(fbcdadfea10c20949a74e50e66c15668) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Rock_02.fbx using Guid(fbcdadfea10c20949a74e50e66c15668) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '86dad02f9af051aaf37456e5549f5704') in 0.059214 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Scripts/KinectGestures.cs
+  artifactKey: Guid(60b976a1901bb5d478901026c07729cb) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Scripts/KinectGestures.cs using Guid(60b976a1901bb5d478901026c07729cb) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '5dd2a04214a7750164a408f23bf173b7') in 0.025055 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/PolygonNature/Models/SM_Plant_Fern_Leaves_01.fbx
+  artifactKey: Guid(669ca1a8e48508b45a6874cf41fc5704) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Plant_Fern_Leaves_01.fbx using Guid(669ca1a8e48508b45a6874cf41fc5704) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'f13d62c2a96389522f01e44e50f6b615') in 0.072283 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Scripts/JointPositionsFilter.cs
+  artifactKey: Guid(2c658dc552357fd44aa84e9e8b56b0ee) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Scripts/JointPositionsFilter.cs using Guid(2c658dc552357fd44aa84e9e8b56b0ee) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '59feb95fb5530df7a5eb08887c31535f') in 0.027197 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/PolygonNature/Models/SM_Plant_Bush_01.fbx
+  artifactKey: Guid(2d954327a531fe54f8c703e334d59a21) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Plant_Bush_01.fbx using Guid(2d954327a531fe54f8c703e334d59a21) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'c6656a29b62fa8cc950b48f8701d6cf4') in 0.062060 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/PolygonNature/Models/SM_Terrain_Ice_01.fbx
+  artifactKey: Guid(2762cc2cc7877234892f29f0cbc568ad) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Terrain_Ice_01.fbx using Guid(2762cc2cc7877234892f29f0cbc568ad) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'de2dd19f61580161650884d31111a708') in 0.079413 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/PolygonNature/Models/SM_Tree_Pine_Small_01.fbx
+  artifactKey: Guid(c5ae731454235a646879e17cb4eac490) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Tree_Pine_Small_01.fbx using Guid(c5ae731454235a646879e17cb4eac490) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '0ea71b947c999393ae032551ff7e19e5') in 0.073976 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/PolygonNature/Models/SM_Tree_Birch_03.fbx
+  artifactKey: Guid(5aba6ab4516f7ce46a83529e07bc6c46) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Tree_Birch_03.fbx using Guid(5aba6ab4516f7ce46a83529e07bc6c46) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'b4617b22b302d597e30b2d98927a56de') in 0.074867 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000073 seconds.
+  path: Assets/PolygonNature/Models/SM_Tree_Birch_01.fbx
+  artifactKey: Guid(5b8619cd77cebea4e8da3a08467ce1a9) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Tree_Birch_01.fbx using Guid(5b8619cd77cebea4e8da3a08467ce1a9) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '9650361f5ae6550b18232bc6989867e2') in 0.067162 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/PolygonNature/Models/SM_Terrain_Ground_Mound_Small_02.fbx
+  artifactKey: Guid(67b131e43385be644bf9d970d8becf9f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Terrain_Ground_Mound_Small_02.fbx using Guid(67b131e43385be644bf9d970d8becf9f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '1280d4f605ba9d645c42b6a6fd0a4562') in 0.064589 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/PolygonNature/Models/SM_Tree_Birch_Small_01.fbx
+  artifactKey: Guid(c4f2d6e9158d8654681c23faf4527487) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Tree_Birch_Small_01.fbx using Guid(c4f2d6e9158d8654681c23faf4527487) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'f7b62f49202b5d62d010948bbb755b8b') in 0.077684 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/PolygonNature/Models/SM_Terrain_Rubble_Pebbles_03.fbx
+  artifactKey: Guid(0cd7fa9b155bcd34ea9645182782c989) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Terrain_Rubble_Pebbles_03.fbx using Guid(0cd7fa9b155bcd34ea9645182782c989) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '3ddc53e55fa26dddce1c20b6b2d3dff7') in 0.076289 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/PolygonNature/Models/SM_Terrain_Swamp_Growth_01.fbx
+  artifactKey: Guid(6f71dbacc2fd0de46b3b871c2f1ec19a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Terrain_Swamp_Growth_01.fbx using Guid(6f71dbacc2fd0de46b3b871c2f1ec19a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '8d720e69e04096261e0d602d1e0271da') in 0.067636 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/PolygonNature/Models/SM_Terrain_GrassEdge_02.fbx
+  artifactKey: Guid(0ffc7bd2da481474ba8219f772372cd2) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Terrain_GrassEdge_02.fbx using Guid(0ffc7bd2da481474ba8219f772372cd2) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '7b2b606c718e028d44f30f2a5f1a9f8c') in 0.067492 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/PolygonNature/Models/SM_Tree_PolyPine_01.fbx
+  artifactKey: Guid(58d8bda0cd051e741b95a5337967e4f8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Tree_PolyPine_01.fbx using Guid(58d8bda0cd051e741b95a5337967e4f8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'f5888a8328416c8e3ebcea8f8f40240a') in 0.060364 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/PolygonNature/Models/SM_Tree_Pine_Large_02.fbx
+  artifactKey: Guid(c3ac157f477d9ff41843366b09f00c19) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Tree_Pine_Large_02.fbx using Guid(c3ac157f477d9ff41843366b09f00c19) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'b671c9fbd6a1a3683257d22e2187e52e') in 0.073123 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/PolygonNature/Models/SM_Tree_03.fbx
+  artifactKey: Guid(6b4b83d69500af34b95cbb2712a2b415) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Tree_03.fbx using Guid(6b4b83d69500af34b95cbb2712a2b415) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'bbf64312a033bd537db3db1d4432b1cf') in 0.056627 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/PolygonNature/Models/SM_Terrain_GrassEdge_03.fbx
+  artifactKey: Guid(a0a694bfff3be3c4495c882d2173882a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Terrain_GrassEdge_03.fbx using Guid(a0a694bfff3be3c4495c882d2173882a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'ef0f3773b760b0e87d16d5fe2a69d3a0') in 0.074888 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/PolygonNature/Models/SM_Terrain_GrassEdge_04.fbx
+  artifactKey: Guid(95773b53433616a4b84b46213e5b6377) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Terrain_GrassEdge_04.fbx using Guid(95773b53433616a4b84b46213e5b6377) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '10ddbe24245c66edbf86dd4d80ff5470') in 0.071139 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/PolygonNature/Models/SM_Tree_Dead_01.fbx
+  artifactKey: Guid(40b390cd5b2cd6047999c44e654399be) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Tree_Dead_01.fbx using Guid(40b390cd5b2cd6047999c44e654399be) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'c51323f8c8bfa6b9e0d5fe118e47b89f') in 0.065639 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/PolygonNature/Models/SM_Tree_Generic_Giant_01.fbx
+  artifactKey: Guid(2a09a12473720d545bc0108ca893e759) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Tree_Generic_Giant_01.fbx using Guid(2a09a12473720d545bc0108ca893e759) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '413e2b066b442d4a502962fff1a5881f') in 0.090622 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 17
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/PolygonNature/Models/SM_Terrain_RiverSide_01.fbx
+  artifactKey: Guid(e1c08a19521c1f741837f41e334f8d23) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Terrain_RiverSide_01.fbx using Guid(e1c08a19521c1f741837f41e334f8d23) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '92d744c71dd78894229b9ea6e10e768a') in 0.061962 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000093 seconds.
+  path: Assets/PolygonNature/Models/SM_Tree_Birch_Dead_01.fbx
+  artifactKey: Guid(51ec3ce6312e3f840834f946f5c2056d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Tree_Birch_Dead_01.fbx using Guid(51ec3ce6312e3f840834f946f5c2056d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'c8426b25f57900d645d7ac497ced944a') in 0.070514 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/PolygonNature/Models/SM_Terrain_Mountain_01.fbx
+  artifactKey: Guid(26fa1a814c256cd4bbabb8b811470657) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Terrain_Mountain_01.fbx using Guid(26fa1a814c256cd4bbabb8b811470657) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '6bdd71006508d5bfc3623b0f0cba086f') in 0.069053 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/PolygonNature/Models/SM_Tree_Log_01.fbx
+  artifactKey: Guid(77ea8f3a78624e8459b3c7243f68bb2e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Tree_Log_01.fbx using Guid(77ea8f3a78624e8459b3c7243f68bb2e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'eb936ebb2cafebd5fe14caa243304191') in 0.065971 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/PolygonNature/Models/SM_Terrain_Swamp_Growth_02.fbx
+  artifactKey: Guid(620987034c4da62449f629fa4574ed4d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Terrain_Swamp_Growth_02.fbx using Guid(620987034c4da62449f629fa4574ed4d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '0fa692eb61f7c6f1f4e22c8d6a0456b7') in 0.064965 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/PolygonNature/Models/SM_Tree_Pine_Base_01.fbx
+  artifactKey: Guid(8ff5226f8dc25464aaf8ed808328e7f1) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Tree_Pine_Base_01.fbx using Guid(8ff5226f8dc25464aaf8ed808328e7f1) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '107629bbd47dd69f9366149720583ec3') in 0.061991 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Prefabs/Track3.prefab
+  artifactKey: Guid(b02e94674bbcf0043b2362f6f2e2bf62) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Prefabs/Track3.prefab using Guid(b02e94674bbcf0043b2362f6f2e2bf62) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '371cb5105661f17827d0291a33eea4b9') in 0.045418 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 287
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Scenes/main.unity
+  artifactKey: Guid(f65ffa862a4eea242a8b5e75a7b6c687) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Scenes/main.unity using Guid(f65ffa862a4eea242a8b5e75a7b6c687) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '25c6105d4fe579d5e0a797dccea72ab9') in 0.025769 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/PolygonNature/Models/SM_Prop_Pillar_Broken_Moss_01.fbx
+  artifactKey: Guid(7ef9c82c0652fdd46b8b5232b4447dfb) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Prop_Pillar_Broken_Moss_01.fbx using Guid(7ef9c82c0652fdd46b8b5232b4447dfb) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '724d1b5cf69e72d1205cfc0cb035ebd3') in 0.076515 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Materials/3.mat
+  artifactKey: Guid(ac2ebc197789e8e489574b2f04a288d6) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Materials/3.mat using Guid(ac2ebc197789e8e489574b2f04a288d6) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '3227c9401ec2c8552149a5f7c2086f6d') in 0.031519 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/PolygonNature/Models/SM_Swamp_Root_01.fbx
+  artifactKey: Guid(ea4d819ccb0a1164eb4cf0488c7fbf9a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Swamp_Root_01.fbx using Guid(ea4d819ccb0a1164eb4cf0488c7fbf9a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'b48ed228e269d2fa0d2f0a3de7645999') in 0.162250 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Resources/BillingMode.json
+  artifactKey: Guid(4ef1ed18a841e1e4a84b6d6045382f82) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Resources/BillingMode.json using Guid(4ef1ed18a841e1e4a84b6d6045382f82) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'ad211decadfc4a6d2aa1b0917d9a32bb') in 0.067945 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/PolygonNature/Models/River_Plane_01.fbx
+  artifactKey: Guid(f96cefbec34ddbd4f83eaabcce98949f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/River_Plane_01.fbx using Guid(f96cefbec34ddbd4f83eaabcce98949f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '6f3a883ec1f3671f0384521a59a7cfd2') in 0.109419 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/PolygonNature/Models/SM_Terrain_GrassEdge_Roots_02.fbx
+  artifactKey: Guid(1c4c84e3e506e7b4781542aa67e4c4f1) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Terrain_GrassEdge_Roots_02.fbx using Guid(1c4c84e3e506e7b4781542aa67e4c4f1) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'c417d9d65c8faaac847f55f6cf51db8f') in 0.081870 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Prefabs/Track1 (1).prefab
+  artifactKey: Guid(521038487d9ee43488e5154dc28eea18) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Prefabs/Track1 (1).prefab using Guid(521038487d9ee43488e5154dc28eea18) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '1c49b0b2bbda2283194df344dcbbae58') in 0.164333 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3217
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/PolygonNature/Shaders/SyntyStudios_Trees.shader
+  artifactKey: Guid(4b0390819f518774fa1a44198298459a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Shaders/SyntyStudios_Trees.shader using Guid(4b0390819f518774fa1a44198298459a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '2419235bb42415e7eae0de452387c1b0') in 0.044876 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/PolygonNature/Models/SM_Tree_Stump_02.fbx
+  artifactKey: Guid(73ed25628522c894895138932b201f6a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Tree_Stump_02.fbx using Guid(73ed25628522c894895138932b201f6a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'c67132629efefa1406c78a9340abbd74') in 0.069170 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Prefabs/Resources/HandCursor32.png
+  artifactKey: Guid(55b9da46e4eef3f4cafab36e66796aeb) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Prefabs/Resources/HandCursor32.png using Guid(55b9da46e4eef3f4cafab36e66796aeb) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '13f39bfbd927a8d54e2ed919201f73d0') in 0.068534 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Prefabs/Resources/BlurShader.shader
+  artifactKey: Guid(0d5c5a1024833704793cca0992b38035) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Prefabs/Resources/BlurShader.shader using Guid(0d5c5a1024833704793cca0992b38035) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '455387412f0c4578eced4f4a7c11fbb8') in 0.032024 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/PolygonNature/Models/SM_Tree_Willow_Small_01.fbx
+  artifactKey: Guid(6815c2213e8b85842b1fc80212901a1f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Tree_Willow_Small_01.fbx using Guid(6815c2213e8b85842b1fc80212901a1f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'be8d5bffaa83f20f076e8af4cb583226') in 0.085470 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/PolygonNature/Shaders/StandardMike.shader
+  artifactKey: Guid(e1c88f5d9c59cc54eb29592b8f5eca31) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Shaders/StandardMike.shader using Guid(e1c88f5d9c59cc54eb29592b8f5eca31) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'c954e8884bbe0dba2fb72c2fe7213a6e') in 0.037371 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/PolygonNature/Textures/PolygonNature_04.png
+  artifactKey: Guid(458815036a8f55d4facb5830e312f957) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Textures/PolygonNature_04.png using Guid(458815036a8f55d4facb5830e312f957) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '38211ead90434b40dd8bdc618cff9ccb') in 0.068077 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Prefabs/Resources/Erode.shader
+  artifactKey: Guid(8f56c7aaead7ed348811c5a17b3b428e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Prefabs/Resources/Erode.shader using Guid(8f56c7aaead7ed348811c5a17b3b428e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '7e3f06d0101c822f9a2531efcb5a208b') in 0.030422 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/PolygonNature/Models/SM_Tree_PolyPine_Sparse_03.fbx
+  artifactKey: Guid(ffd7554c6939e234893b5006a1407c54) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Tree_PolyPine_Sparse_03.fbx using Guid(ffd7554c6939e234893b5006a1407c54) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '29d750722ff386a2d69f35967e267d4c') in 0.182128 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/PolygonNature/Models/SM_Tree_Swamp_Branch_02.fbx
+  artifactKey: Guid(c2166a7e43428d948aae4de3e26014a3) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Tree_Swamp_Branch_02.fbx using Guid(c2166a7e43428d948aae4de3e26014a3) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'ef9cc675eebbc22f83a9036f092a7042') in 0.136605 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000054 seconds.
+  path: Assets/Prefabs/Resources/DepthShader.shader
+  artifactKey: Guid(9373070235d13fb4698a742af59b284d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Prefabs/Resources/DepthShader.shader using Guid(9373070235d13fb4698a742af59b284d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '534aa90340feeba393192b65e5c81fcc') in 0.049560 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/PolygonNature/Models/SM_Tree_Stump_04.fbx
+  artifactKey: Guid(9453616870333a247ada21c9b7c35684) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Tree_Stump_04.fbx using Guid(9453616870333a247ada21c9b7c35684) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '2a4aa5beaa6040ee334f3c007dfbb470') in 0.080821 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000079 seconds.
+  path: Assets/PolygonNature/Shaders/SkyGradient.shader
+  artifactKey: Guid(fefd59ec9a96d744aa1f9f12938abd4e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Shaders/SkyGradient.shader using Guid(fefd59ec9a96d744aa1f9f12938abd4e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '01b922abbd90cb934b2434f5d6dfadf8') in 0.040170 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/PolygonNature/Models/SM_Tree_Twig_05.fbx
+  artifactKey: Guid(e67b983209077124ca768cd6603a85b8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Tree_Twig_05.fbx using Guid(e67b983209077124ca768cd6603a85b8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'd721685837e180a6119425a00ae1c904') in 0.088279 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000066 seconds.
+  path: Assets/PolygonNature/Models/SM_Tree_Swamp_Root_02.fbx
+  artifactKey: Guid(d4fd2352d6af9744b9fa4ea2da5ecb0b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Tree_Swamp_Root_02.fbx using Guid(d4fd2352d6af9744b9fa4ea2da5ecb0b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '5571b4f5449ccadce0b2a43f0a60d88f') in 0.071028 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/PolygonNature/Models/SM_Tree_Swamp_Root_01.fbx
+  artifactKey: Guid(8d78a700f8b741f439f9d96feaaf3527) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Tree_Swamp_Root_01.fbx using Guid(8d78a700f8b741f439f9d96feaaf3527) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'fb3163ed2e28299fb27e4bb696895f38') in 0.070668 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/PolygonNature/Models/SM_Tree_Swamp_Branch_01.fbx
+  artifactKey: Guid(50f7b52394dbcf04bbf03a7bba74792a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Tree_Swamp_Branch_01.fbx using Guid(50f7b52394dbcf04bbf03a7bba74792a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '58a6f25121a243e679be675800145146') in 0.059775 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/PolygonNature/Shaders/SyntyStudios_Water.shader
+  artifactKey: Guid(1ab581f9e0198304996581171522f458) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Shaders/SyntyStudios_Water.shader using Guid(1ab581f9e0198304996581171522f458) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '18191d55e503eb6f4f3c8db97f5f46a0') in 0.030277 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/PolygonNature/Scenes/DemoScene_01.unity
+  artifactKey: Guid(d5673b812d5fa6d4abc53777e9b3fa6b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Scenes/DemoScene_01.unity using Guid(d5673b812d5fa6d4abc53777e9b3fa6b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'e2ecdfe80ae8f76076e98a9c151e87bf') in 0.023444 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/PolygonNature/Models/SM_Tree_Round_01.fbx
+  artifactKey: Guid(98ac0bced6d736543aca0d14a8ecb7e0) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Tree_Round_01.fbx using Guid(98ac0bced6d736543aca0d14a8ecb7e0) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '1aff6a23628a0efda7d6a057f25aeeac') in 0.066095 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000064 seconds.
+  path: Assets/PolygonNature/Models/SM_Tree_Round_02.fbx
+  artifactKey: Guid(9fae74d265a74ed47af4a6cde5522f5b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Tree_Round_02.fbx using Guid(9fae74d265a74ed47af4a6cde5522f5b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '68ee8940753e953da1791fbf50ce0cec') in 0.066966 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Prefabs/Resources/FlippedColorBodyShader.shader
+  artifactKey: Guid(6bec11f9d630aa14ba55ba8b71733f5b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Prefabs/Resources/FlippedColorBodyShader.shader using Guid(6bec11f9d630aa14ba55ba8b71733f5b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'a283fa371f07ce3250244edd6737efb5') in 0.028027 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/PolygonNature/Shaders/SyntyStudios_LOD.shader
+  artifactKey: Guid(3357a1db18fee1f4f8fab7bf6f39c214) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Shaders/SyntyStudios_LOD.shader using Guid(3357a1db18fee1f4f8fab7bf6f39c214) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '734c4c1b6b18bceea9ed11e3b19afdaf') in 0.030921 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/PolygonNature/Models/SM_Tree_Round_03.fbx
+  artifactKey: Guid(f44166793c4313844aacaf4eac69efb3) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Tree_Round_03.fbx using Guid(f44166793c4313844aacaf4eac69efb3) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'd7c80f20d9234fba0ec8dd1500031cd6') in 0.070831 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/PolygonNature/Models/SM_Tree_PolyPine_Sparse_01.fbx
+  artifactKey: Guid(2e7d492c6dacb1f40a667eb19bf64289) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Tree_PolyPine_Sparse_01.fbx using Guid(2e7d492c6dacb1f40a667eb19bf64289) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'd806776dfaec76a6ba9e1d3a99d85321') in 0.073919 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Prefabs/Resources/GripCursor32.png
+  artifactKey: Guid(475d892be250472448901e2ac7e4f3da) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Prefabs/Resources/GripCursor32.png using Guid(475d892be250472448901e2ac7e4f3da) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'dcce696ffbe99b77ae054b99374424a7') in 0.068759 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/PolygonNature/Models/SM_Tree_Twig_01.fbx
+  artifactKey: Guid(806663ca54007164e80270f6c0c34f3a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Tree_Twig_01.fbx using Guid(806663ca54007164e80270f6c0c34f3a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '9bcb3f6340d96c06e452ebb5a7f0820e') in 0.068905 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/PolygonNature/Models/SM_Tree_Vines_04.fbx
+  artifactKey: Guid(aa81795d29a7d0a4780f00f4bcab627c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Tree_Vines_04.fbx using Guid(aa81795d29a7d0a4780f00f4bcab627c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '9a3a431fabecfb1c7dbc6b8db6d89338') in 0.073396 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Prefabs/Resources/Color2BodyShader.shader
+  artifactKey: Guid(8485281ea3384cd48a7d533c8f365373) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Prefabs/Resources/Color2BodyShader.shader using Guid(8485281ea3384cd48a7d533c8f365373) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '16138c0b10b68cdebf4795f7f6d1c335') in 0.027481 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Prefabs/Resources/BodyShader.shader
+  artifactKey: Guid(6b96b6bb5b4e1dd40865a0fcda7cadbb) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Prefabs/Resources/BodyShader.shader using Guid(6b96b6bb5b4e1dd40865a0fcda7cadbb) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'd95c80d04fbf75b8e10e39abdfbee668') in 0.028255 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/PolygonNature/Models/SM_Tree_Round_04.fbx
+  artifactKey: Guid(fb131ee931a30b140b8ee2330ef22aeb) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Tree_Round_04.fbx using Guid(fb131ee931a30b140b8ee2330ef22aeb) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'df4d62cde5cb211947987f59f0f97b29') in 0.058667 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/PolygonNature/Models/SM_Tree_Vines_01.fbx
+  artifactKey: Guid(89d5f4db88546fd4fadf6d661b38a4a7) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Tree_Vines_01.fbx using Guid(89d5f4db88546fd4fadf6d661b38a4a7) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '96db1ce20f53712d6cc37e340de6b588') in 0.073631 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/PolygonNature/Models/River_Plane_Dip_02.fbx
+  artifactKey: Guid(088374a8599b68a48853f301159764d4) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/River_Plane_Dip_02.fbx using Guid(088374a8599b68a48853f301159764d4) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '29a520a8e8429c2d15f02ee0e5ea2333') in 0.067797 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/AnimatorController/MenuAnimations.controller
+  artifactKey: Guid(9ce71650ede023d46803e4713bc96649) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/AnimatorController/MenuAnimations.controller using Guid(9ce71650ede023d46803e4713bc96649) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'e1487e38206fa049ba0f190261fbbd11') in 0.164454 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 17
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Scripts/KinectScripts/KinectRecorderPlayer.cs
+  artifactKey: Guid(d8a2276ae0c75c9439e36365c3e7554d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Scripts/KinectScripts/KinectRecorderPlayer.cs using Guid(d8a2276ae0c75c9439e36365c3e7554d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '697e358a333a82d65ef5b7cd5a9683d9') in 0.030145 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt
+  artifactKey: Guid(d82c1b31c7e74239bff1220585707d2b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt using Guid(d82c1b31c7e74239bff1220585707d2b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '7bb4d231b747ddf22c135ec87924b54e') in 0.026271 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/PolygonNature/FX/FX_Materials/FX_Ring_Semi.png
+  artifactKey: Guid(25dd648a086b2d749a847ca24d23f80e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/FX/FX_Materials/FX_Ring_Semi.png using Guid(25dd648a086b2d749a847ca24d23f80e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '402c9ed883fbe94ca94331860c97a398') in 0.061012 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Scripts/MenuScene/MenuGestureListener.cs
+  artifactKey: Guid(5187359313b790b40b764c9785f1feb4) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Scripts/MenuScene/MenuGestureListener.cs using Guid(5187359313b790b40b764c9785f1feb4) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '7928b1219ed6aa0bfc2d92cb137ccc2f') in 0.030103 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/PolygonNature/FX/FX_Materials/SunBeam_Particles.png
+  artifactKey: Guid(481a4bf8633827b4998c05ee4d9ff706) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/FX/FX_Materials/SunBeam_Particles.png using Guid(481a4bf8633827b4998c05ee4d9ff706) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '1a63838f11dda06e36e922f95d53cfb0') in 0.068553 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/PolygonNature/FX/FX_Models/SM_Particle_Smoke_01.fbx
+  artifactKey: Guid(41e18b74cd8bd984b94d58c040bb66da) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/FX/FX_Models/SM_Particle_Smoke_01.fbx using Guid(41e18b74cd8bd984b94d58c040bb66da) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '79929929e8ba7cef8d4fbad6a6b65159') in 0.071010 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/PolygonNature/FX/FX_Materials/GrassParticle.png
+  artifactKey: Guid(5bd785228a7020c4695d1d76924864a8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/FX/FX_Materials/GrassParticle.png using Guid(5bd785228a7020c4695d1d76924864a8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '86258b762ce8e778e7468fd3d224a368') in 0.066194 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Prefabs/Resources/ReleaseCursor32.png
+  artifactKey: Guid(deab68507f779a144b807ddc9587f2fe) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Prefabs/Resources/ReleaseCursor32.png using Guid(deab68507f779a144b807ddc9587f2fe) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '32d54ba52d051aba215f5ffd1f971230') in 0.078554 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Scripts/MainScene/PlayerGestureListener.cs
+  artifactKey: Guid(92c49404e5261a64d8ef76d57330742a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Scripts/MainScene/PlayerGestureListener.cs using Guid(92c49404e5261a64d8ef76d57330742a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '0fe03e0daaaf73e954cdcaac09f449c4') in 0.028548 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/TextMesh Pro/Documentation/TextMesh Pro User Guide 2016.pdf
+  artifactKey: Guid(1b8d251f9af63b746bf2f7ffe00ebb9b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/TextMesh Pro/Documentation/TextMesh Pro User Guide 2016.pdf using Guid(1b8d251f9af63b746bf2f7ffe00ebb9b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'd3749fca4427f9ab5c01d7918483c22e') in 0.029729 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/PolygonNature/FX/FX_Models/Plane_Particle.obj
+  artifactKey: Guid(30479c000e383a745bd05d57364b1f61) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/FX/FX_Models/Plane_Particle.obj using Guid(30479c000e383a745bd05d57364b1f61) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'ca1fa8d8d2617eaf96a72cccce738e33') in 0.068560 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/PolygonNature/FX/FX_Materials/Smoke_Material.mat
+  artifactKey: Guid(694e8e05d25f4bc4ca6620f58c7861b8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/FX/FX_Materials/Smoke_Material.mat using Guid(694e8e05d25f4bc4ca6620f58c7861b8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '2feb6403955e55beee6a8ef709f441d4') in 0.057148 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/WorldSkies/Textures/Right_Tex.png
+  artifactKey: Guid(9fc4d8f41e49128449a5c76714014d50) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/WorldSkies/Textures/Right_Tex.png using Guid(9fc4d8f41e49128449a5c76714014d50) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '6ad3026a49106bce8d80ef2ffe3cf866') in 0.054602 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/WorldSkies/Textures/Up_Tex.png
+  artifactKey: Guid(68210b160be204e44b2243ddb641c50a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/WorldSkies/Textures/Up_Tex.png using Guid(68210b160be204e44b2243ddb641c50a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '55d74ec4ca5fcd7b2a25bc0812db3554') in 0.057155 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/PolygonNature/FX/FX_Materials/Flies.mat
+  artifactKey: Guid(2ebe5f4397ab6f540a440c1b54e797bf) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/FX/FX_Materials/Flies.mat using Guid(2ebe5f4397ab6f540a440c1b54e797bf) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '6bad844fd5aaed45d4b5b2d10b83d1d8') in 0.052367 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/WorldSkies/Textures/Back_Tex.png
+  artifactKey: Guid(14e55c3b4d7024b45b7a2f443d5a5478) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/WorldSkies/Textures/Back_Tex.png using Guid(14e55c3b4d7024b45b7a2f443d5a5478) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '3b42bea07ab59bff40f5abcaa570bcdb') in 0.058795 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Prefabs/Resources/KinectV1FaceData.zip.bytes
+  artifactKey: Guid(8b1a0fd869e92754583cfaf1292ae933) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Prefabs/Resources/KinectV1FaceData.zip.bytes using Guid(8b1a0fd869e92754583cfaf1292ae933) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'e69a5fda1224d102fc1f49a87a42fd2f') in 0.037333 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/PolygonNature/Models/SM_Plant_Mushrooms_01.fbx
+  artifactKey: Guid(219cf4b135cd5a64f9a2dbdcfda80acd) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Plant_Mushrooms_01.fbx using Guid(219cf4b135cd5a64f9a2dbdcfda80acd) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '5a6114df2282145b3affb454a295471c') in 0.058202 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/U3D资源基地 - 访问获取更多资源.url
+  artifactKey: Guid(a49431281a80d4a4cbb27e372f26e0b0) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/U3D资源基地 - 访问获取更多资源.url using Guid(a49431281a80d4a4cbb27e372f26e0b0) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '9394265f0a95301a8cb95660e785553c') in 0.054245 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/PolygonNature/Models/SM_Tree_Pine_01.fbx
+  artifactKey: Guid(5514696c048ea514c8e0bbd59d370247) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Tree_Pine_01.fbx using Guid(5514696c048ea514c8e0bbd59d370247) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '9a15e1df8b273aac90de13a9831179b3') in 0.134882 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.001543 seconds.
+  path: Assets/PolygonNature/Models/SM_Tree_Generic_01.fbx
+  artifactKey: Guid(b110fdc8bc6ceea41aa943a1b2618d51) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Tree_Generic_01.fbx using Guid(b110fdc8bc6ceea41aa943a1b2618d51) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '01ce918b86c46fced171b592a002de8d') in 0.125564 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Prefabs/Resources/SpeechGrammar.grxml.txt
+  artifactKey: Guid(bc059d1286372af419093f7b29a2b7d8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Prefabs/Resources/SpeechGrammar.grxml.txt using Guid(bc059d1286372af419093f7b29a2b7d8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'cd5ceca49819849a5135249e92a4fb66') in 0.060209 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Scripts/MainScene/GamingBGMController.cs
+  artifactKey: Guid(5982d23ae5d70b040a0f7c9b6740e785) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Scripts/MainScene/GamingBGMController.cs using Guid(5982d23ae5d70b040a0f7c9b6740e785) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'bfb81cfc4da91b80cd608457c10fdbe2') in 0.061409 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/PolygonNature/Models/SM_Plant_Grass_04.fbx
+  artifactKey: Guid(9e83d711d4b07434996cf1ab95508652) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Models/SM_Plant_Grass_04.fbx using Guid(9e83d711d4b07434996cf1ab95508652) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '674b3974f78d5bc1c7e8e2cd174d5ed8') in 0.082130 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Prefabs/lowWall.prefab
+  artifactKey: Guid(5e833c550384cb44594fd4f2650c8cbe) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Prefabs/lowWall.prefab using Guid(5e833c550384cb44594fd4f2650c8cbe) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '082ece932afe2bec7bb2f78d505e1c72') in 0.054665 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/TextMesh Pro/Sprites/EmojiOne.json
+  artifactKey: Guid(8f05276190cf498a8153f6cbe761d4e6) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/TextMesh Pro/Sprites/EmojiOne.json using Guid(8f05276190cf498a8153f6cbe761d4e6) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'e6489b85a3d803ac9a96ad65a247d6d0') in 0.042597 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Prefabs/Resources/NuiDatabase.zip.bytes
+  artifactKey: Guid(d9f13faf1a5fec34db9ecdc21c546823) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Prefabs/Resources/NuiDatabase.zip.bytes using Guid(d9f13faf1a5fec34db9ecdc21c546823) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'f7891d8a66a723d0a0a10194d3d9e7ce') in 0.103407 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/PolygonNature/FX/FX_Materials/Ripple_Material.mat
+  artifactKey: Guid(8cde9f99058d843429559f2b25a925eb) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/FX/FX_Materials/Ripple_Material.mat using Guid(8cde9f99058d843429559f2b25a925eb) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'd68af406a77f355f4bc32bbfa9914a9b') in 0.054350 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/PolygonNature/FX/FX_Materials/Grass_Particle.mat
+  artifactKey: Guid(82c0d669e4bbcce44a6ba92f089a6537) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/FX/FX_Materials/Grass_Particle.mat using Guid(82c0d669e4bbcce44a6ba92f089a6537) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '50c177babfd9c320311a7ab616142d14') in 0.058029 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Scripts/KinectScripts/AvatarControllerClassic.cs
+  artifactKey: Guid(7b38f8c0e60334143a1b54003b3a0ae5) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Scripts/KinectScripts/AvatarControllerClassic.cs using Guid(7b38f8c0e60334143a1b54003b3a0ae5) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '45699abe05154040788a53a914dc2de8') in 0.034242 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Scripts/KinectScripts/PortraitBackground.cs
+  artifactKey: Guid(78b5cd09b2fe6a74b822705cd59951f1) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Scripts/KinectScripts/PortraitBackground.cs using Guid(78b5cd09b2fe6a74b822705cd59951f1) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '1b32342e0d0c0a5995f4f1eeceb78d3a') in 0.032233 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/PolygonNature/FX/FX_Materials/Water_FX.mat
+  artifactKey: Guid(47be28ae53899c440a4bdc7de32df96c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/FX/FX_Materials/Water_FX.mat using Guid(47be28ae53899c440a4bdc7de32df96c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'efd85fb3ba743d2155d1135204a22297') in 0.064583 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Prefabs/Resources/seated.gbd.bytes
+  artifactKey: Guid(b01c6442ce328204683d61eff6090116) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Prefabs/Resources/seated.gbd.bytes using Guid(b01c6442ce328204683d61eff6090116) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'e2dcff1aee81ac720880610a49bbb32d') in 0.053747 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Scripts/MainScene/PlayerController.cs
+  artifactKey: Guid(c7ca17e2a7c997947b9d7531751a78f2) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Scripts/MainScene/PlayerController.cs using Guid(c7ca17e2a7c997947b9d7531751a78f2) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'a9bf1ea08b0c9fc464d467c03a4d5821') in 0.033910 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Scripts/MainScene/Roll.cs
+  artifactKey: Guid(4c1d94cdd61b6f9439377bfcb6e328f5) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Scripts/MainScene/Roll.cs using Guid(4c1d94cdd61b6f9439377bfcb6e328f5) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'def938f783b607f09c2f0b5bc1013b36') in 0.051679 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000351 seconds.
+  path: Assets/PolygonNature/FX/FX_Materials/StreamParticle.mat
+  artifactKey: Guid(09278252fdc1e5d40a7b0c25948c4056) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/FX/FX_Materials/StreamParticle.mat using Guid(09278252fdc1e5d40a7b0c25948c4056) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '215340d3c4178c342e03df337806fcf6') in 0.077276 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/PolygonNature/FX/FX_Materials/LeaveTexture.png
+  artifactKey: Guid(da01a20cc90345948b6eaae7ec14bf1a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/FX/FX_Materials/LeaveTexture.png using Guid(da01a20cc90345948b6eaae7ec14bf1a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '0f2a4c412120b0d2772eaf162d5e4577') in 0.076704 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/PolygonNature/Materials/LODS/pinetest.mat
+  artifactKey: Guid(e4a251423eb348047bb1b16bb6045cd6) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Materials/LODS/pinetest.mat using Guid(e4a251423eb348047bb1b16bb6045cd6) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'c554f7517fed624209e903fefb3c54a9') in 0.256203 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/PolygonNature/Materials/Water/PolygonNature_Water.mat
+  artifactKey: Guid(4ccd9521bc19372458f9dda2e76fbce6) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Materials/Water/PolygonNature_Water.mat using Guid(4ccd9521bc19372458f9dda2e76fbce6) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '0325a8b88cdf2099c92cf3c2fd460c5a') in 0.153338 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/PolygonNature/Materials/Alternates/PolygonNature_Moss.mat
+  artifactKey: Guid(f971896c66d4a724b98ed0c2bd995abe) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Materials/Alternates/PolygonNature_Moss.mat using Guid(f971896c66d4a724b98ed0c2bd995abe) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'e904d4511b7f3d0c616ac9c2a34ef1df') in 0.086948 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time since last request: 0.000060 seconds.
+  path: Assets/PolygonNature/Materials/Leaves/PolygonNature_Leaves_Base_Yellow.mat
+  artifactKey: Guid(bdbf110afd2c6d04ea3e3640d8758063) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Materials/Leaves/PolygonNature_Leaves_Base_Yellow.mat using Guid(bdbf110afd2c6d04ea3e3640d8758063) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '36a7c39a8575dffaac54b22246692eb2') in 0.099558 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/PolygonNature/Materials/Alternates/PolygonNature_Tree_03.mat
+  artifactKey: Guid(c512e9ee626b2ad47a66f775dd1744e5) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Materials/Alternates/PolygonNature_Tree_03.mat using Guid(c512e9ee626b2ad47a66f775dd1744e5) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'f2f2c3b04fc3ceebadd542b53b1a9966') in 0.053068 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/PolygonNature/Materials/Alternates/PolygonNature_02.mat
+  artifactKey: Guid(27ba6f4262ce0de4c93e6d48082d0008) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Materials/Alternates/PolygonNature_02.mat using Guid(27ba6f4262ce0de4c93e6d48082d0008) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'd5112af47145f90ea612570683a12bc8') in 0.369317 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/PolygonNature/Materials/Misc/PolygonNature_Clouds.mat
+  artifactKey: Guid(82e43ca3c60479049bf27c5eafbdbda5) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Materials/Misc/PolygonNature_Clouds.mat using Guid(82e43ca3c60479049bf27c5eafbdbda5) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: '2351b68308c82f5288c029dc9ea6fef8') in 0.045855 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/PolygonNature/Materials/Misc/PolygonNature_FlowerPatch.mat
+  artifactKey: Guid(cd17ba00b2e97da42ba2a07b8e15762a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Materials/Misc/PolygonNature_FlowerPatch.mat using Guid(cd17ba00b2e97da42ba2a07b8e15762a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'a78148d020a5028356c235deac3b9065') in 0.079559 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/PolygonNature/Materials/Misc/PolygonNature_Tree_Dead.mat
+  artifactKey: Guid(e1f54bdf015ca854499e28adf35f2de1) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/PolygonNature/Materials/Misc/PolygonNature_Tree_Dead.mat using Guid(e1f54bdf015ca854499e28adf35f2de1) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)  -> (artifact id: 'dd3cdcebbecfe5a0aea74d9a35b369cc') in 0.062142 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  1.061 seconds
+Refreshing native plugins compatible for Editor in 18.89 ms, found 2 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Native extension for WebGL target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  3.307 seconds
+Domain Reload Profiling: 4359ms
+	BeginReloadAssembly (345ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (14ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (65ms)
+	RebuildCommonClasses (101ms)
+	RebuildNativeTypeToScriptingClass (33ms)
+	initialDomainReloadingComplete (73ms)
+	LoadAllAssembliesAndSetupDomain (500ms)
+		LoadAssemblies (687ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (24ms)
+			TypeCache.Refresh (10ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (1ms)
+			ResolveRequiredComponents (12ms)
+	FinalizeReload (3308ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (2274ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (78ms)
+			SetLoadedEditorAssemblies (9ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (219ms)
+			ProcessInitializeOnLoadAttributes (1028ms)
+			ProcessInitializeOnLoadMethodAttributes (922ms)
+			AfterProcessingInitializeOnLoad (17ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (17ms)
+Refreshing native plugins compatible for Editor in 35.10 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2691 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 57 unused Assets / (130.7 KB). Loaded Objects now: 3181.
+Memory consumption went from 123.7 MB to 123.5 MB.
+Total: 21.906700 ms (FindLiveObjects: 0.396000 ms CreateObjectMapping: 0.387100 ms MarkObjects: 20.661600 ms  DeleteObjects: 0.460400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
