@@ -29,8 +29,9 @@ public class Roll : MonoBehaviour {
     }
 
     private void Update() {
+        float deltaX = trackCtrl.GetEffectiveSpeedPerSecond() * Time.deltaTime;
         transform.position = new Vector3(
-            transform.position.x + trackCtrl.currentSpeed,
+            transform.position.x + deltaX,
             transform.position.y,
             transform.position.z
         );

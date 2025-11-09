@@ -12,11 +12,8 @@ daily assets update for try.
 U should buy the asset from home store if u use it in your project!
 */
 
-// comment out the following #define, if you want to use the depth sensor and the KinectManager on per-scene basis
-#define USE_SINGLE_KM_IN_MULTIPLE_SCENES
-
-
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 using System;
@@ -129,6 +126,49 @@ public class KinectManager : MonoBehaviour
 	
 	[Tooltip("List of the available gesture listeners. They must implement KinectGestures.GestureListenerInterface. If the list is empty, the available gesture listeners will be detected at start up.")]
 	public List<MonoBehaviour> gestureListeners = new List<MonoBehaviour>();
+	[Tooltip("Keep the KinectManager alive across scene loads to avoid sensor reinitialization.")]
+	public bool persistAcrossScenes = true;
+	private bool applicationIsQuitting = false;
+
+	private void CacheGestureListeners()
+	{
+		if(gestureListeners == null)
+			gestureListeners = new List<MonoBehaviour>();
+
+		gestureListeners.RemoveAll(m => m == null);
+
+		var monoScripts = FindObjectsOfType<MonoBehaviour>();
+
+		for(int i = 0; i < monoScripts.Length; i++)
+		{
+			MonoBehaviour monoScript = monoScripts[i];
+			if(monoScript != null &&
+			   monoScript.enabled &&
+			   typeof(KinectGestures.GestureListenerInterface).IsAssignableFrom(monoScript.GetType()) &&
+			   !gestureListeners.Contains(monoScript))
+			{
+				gestureListeners.Add(monoScript);
+			}
+		}
+	}
+
+	private KinectGestures.GestureListenerInterface[] GetGestureListenersSnapshot()
+	{
+		if(gestureListeners == null || gestureListeners.Count == 0)
+			return Array.Empty<KinectGestures.GestureListenerInterface>();
+
+		List<KinectGestures.GestureListenerInterface> snapshot = new List<KinectGestures.GestureListenerInterface>(gestureListeners.Count);
+		for(int i = 0; i < gestureListeners.Count; i++)
+		{
+			MonoBehaviour mono = gestureListeners[i];
+			if(mono is KinectGestures.GestureListenerInterface listener && listener != null)
+			{
+				snapshot.Add(listener);
+			}
+		}
+
+		return snapshot.ToArray();
+	}
 
 	[Tooltip("GUI-Text to display user detection messages.")]
 	public Text calibrationText;
@@ -1872,6 +1912,23 @@ public class KinectManager : MonoBehaviour
 
 	void Awake()
 	{
+		if(instance != null && instance != this)
+		{
+			Destroy(gameObject);
+			return;
+		}
+
+		instance = this;
+
+		if(!persistAcrossScenes)
+		{
+			Debug.LogWarning("KinectManager: persistAcrossScenes was disabled in the scene; forcing persistence to keep the sensor active across reloads.");
+			persistAcrossScenes = true;
+		}
+
+		DontDestroyOnLoad(gameObject);
+		SceneManager.sceneLoaded += OnSceneLoaded;
+
 		try
 		{
 			bool bOnceRestarted = false;
@@ -2067,7 +2124,7 @@ public class KinectManager : MonoBehaviour
 		// set up the gesture manager, if not already set
 		if(gestureManager == null)
 		{
-			MonoBehaviour[] monoScripts = FindObjectsOfType(typeof(MonoBehaviour)) as MonoBehaviour[];
+			var monoScripts = FindObjectsOfType<MonoBehaviour>();
 			
 			foreach(MonoBehaviour monoScript in monoScripts)
 			{
@@ -2080,21 +2137,7 @@ public class KinectManager : MonoBehaviour
 
 		}
 
-		// try to automatically use the available gesture listeners in the scene
-		if(gestureListeners.Count == 0)
-		{
-			MonoBehaviour[] monoScripts = FindObjectsOfType(typeof(MonoBehaviour)) as MonoBehaviour[];
-			
-			foreach(MonoBehaviour monoScript in monoScripts)
-			{
-				if(typeof(KinectGestures.GestureListenerInterface).IsAssignableFrom(monoScript.GetType()) &&
-				   monoScript.enabled)
-				{
-					//KinectGestures.GestureListenerInterface gl = (KinectGestures.GestureListenerInterface)monoScript;
-					gestureListeners.Add(monoScript);
-				}
-			}
-		}
+		CacheGestureListeners();
 		
         // Initialize user list to contain all users.
         //alUserIds = new List<Int64>();
@@ -2109,10 +2152,8 @@ public class KinectManager : MonoBehaviour
 
 		kinectInitialized = true;
 
-#if USE_SINGLE_KM_IN_MULTIPLE_SCENES
-		DontDestroyOnLoad(gameObject);
-#endif
-		
+		Debug.Log("KinectManager: Kinect sensor initialized.");
+
 		// GUI Text.
 		if(calibrationText != null)
 		{
@@ -2125,22 +2166,63 @@ public class KinectManager : MonoBehaviour
 	//void OnApplicationQuit()
 	void OnDestroy() 
 	{
-		//Debug.Log("KM was destroyed");
+		if(instance != this)
+			return;
 
-		// shut down the Kinect on quitting.
-		if(kinectInitialized)
+		SceneManager.sceneLoaded -= OnSceneLoaded;
+
+		if(applicationIsQuitting)
 		{
-			// stop the background thread
-			kinectReaderRunning = false;
-			kinectReaderThread = null;
-
-			// close the sensor
-			KinectInterop.CloseSensor(sensorData);
-			
-//			KinectInterop.ShutdownKinectSensor();
-
-			instance = null;
+			StopKinect();
 		}
+		else
+		{
+			Debug.Log("KinectManager destroyed while application is running; sensor remains in current state.");
+		}
+
+		instance = null;
+	}
+
+	private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
+	{
+		if(persistAcrossScenes && instance == this)
+		{
+			StartCoroutine(DelayedListenerRefresh());
+		}
+	}
+
+	private IEnumerator DelayedListenerRefresh()
+	{
+		yield return null;
+		CacheGestureListeners();
+	}
+
+	private void StopKinect()
+	{
+		if(!kinectInitialized)
+			return;
+
+		Debug.Log("KinectManager: stopping Kinect sensor.");
+
+		kinectReaderRunning = false;
+		kinectReaderThread = null;
+
+		KinectInterop.CloseSensor(sensorData);
+		sensorData = null;
+
+		kinectInitialized = false;
+	}
+
+	public void RestartKinect()
+	{
+		Debug.Log("KinectManager: restarting Kinect sensor.");
+		StopKinect();
+		StartKinect();
+	}
+
+	private void OnApplicationQuit()
+	{
+		applicationIsQuitting = true;
 	}
 
 	void OnGUI()
@@ -2394,7 +2476,8 @@ public class KinectManager : MonoBehaviour
 //							}
 //						}
 				
-						foreach(KinectGestures.GestureListenerInterface listener in gestureListeners)
+						var listeners = GetGestureListenersSnapshot();
+						foreach(var listener in listeners)
 						{
 							if(listener != null && listener.GestureCompleted(userId, userIndex, gestureData.gesture, (KinectInterop.JointType)gestureData.joint, gestureData.screenPos))
 							{
@@ -2404,7 +2487,8 @@ public class KinectManager : MonoBehaviour
 					}
 					else if(gestureData.cancelled)
 					{
-						foreach(KinectGestures.GestureListenerInterface listener in gestureListeners)
+						var listeners = GetGestureListenersSnapshot();
+						foreach(var listener in listeners)
 						{
 							if(listener != null && listener.GestureCancelled(userId, userIndex, gestureData.gesture, (KinectInterop.JointType)gestureData.joint))
 							{
@@ -2429,7 +2513,8 @@ public class KinectManager : MonoBehaviour
 //							}
 //						}
 						
-						foreach(KinectGestures.GestureListenerInterface listener in gestureListeners)
+						var listeners = GetGestureListenersSnapshot();
+						foreach(var listener in listeners)
 						{
 							if(listener != null)
 							{
@@ -3225,7 +3310,8 @@ public class KinectManager : MonoBehaviour
 				}
 				
 				// notify the gesture listeners about the new user
-				foreach(KinectGestures.GestureListenerInterface listener in gestureListeners)
+				var listeners = GetGestureListenersSnapshot();
+				foreach(var listener in listeners)
 				{
 					if(listener != null)
 					{
@@ -3258,7 +3344,8 @@ public class KinectManager : MonoBehaviour
 		}
 
 		// notify the gesture listeners about the user loss
-		foreach(KinectGestures.GestureListenerInterface listener in gestureListeners)
+		var listeners = GetGestureListenersSnapshot();
+		foreach(var listener in listeners)
 		{
 			if(listener != null)
 			{

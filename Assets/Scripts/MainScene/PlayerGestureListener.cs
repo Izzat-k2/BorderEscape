@@ -2,6 +2,7 @@
 using UnityEngine;
 using System.Collections;
 using System;
+using System.Collections.Generic;
 using UnityEngine.UI;
 
 //using Windows.Kinect;
@@ -31,13 +32,20 @@ public class PlayerGestureListener : MonoBehaviour, KinectGestures.GestureListen
     private bool leanLeft;
     private bool psi;
     private bool jump;
+    private float lastJumpStrength = 0f;
     private bool wave;
 
     private bool IsJumpCD = false;
-    //squat action lasts 30 frames
-    public int squat_count = 90;
     //the interval between jump and squat
     private int jump_count = 10;
+
+    [Header("Squat Hold Tuning")]
+    [SerializeField]
+    private float squatHoldGraceSeconds = 0.25f;
+    private float lastSquatSignalTime = -1f;
+    private readonly Dictionary<KinectGestures.Gestures, float> gestureProgress = new Dictionary<KinectGestures.Gestures, float>();
+    private readonly Dictionary<KinectGestures.Gestures, float> gestureProgressTimestamp = new Dictionary<KinectGestures.Gestures, float>();
+    private const float gestureProgressHoldSeconds = 1.5f;
 
 
     /// <summary>
@@ -49,6 +57,62 @@ public class PlayerGestureListener : MonoBehaviour, KinectGestures.GestureListen
         get
         {
             return instance;
+        }
+    }
+
+    public float GetGestureProgress(KinectGestures.Gestures gesture)
+    {
+        if (gestureProgress.TryGetValue(gesture, out float value))
+        {
+            if (!gestureProgressTimestamp.TryGetValue(gesture, out float timestamp) ||
+                (Time.realtimeSinceStartup - timestamp) <= gestureProgressHoldSeconds)
+            {
+                return value;
+            }
+        }
+
+        return 0f;
+    }
+
+    public bool PeekGesture(KinectGestures.Gestures gesture)
+    {
+        switch (gesture)
+        {
+            case KinectGestures.Gestures.SwipeLeft:
+                return swipeLeft;
+            case KinectGestures.Gestures.SwipeRight:
+                return swipeRight;
+            case KinectGestures.Gestures.SwipeUp:
+                return swipeUp;
+            case KinectGestures.Gestures.Run:
+                return run;
+            case KinectGestures.Gestures.Squat:
+                return squat;
+            case KinectGestures.Gestures.LeanLeft:
+                return leanLeft;
+            case KinectGestures.Gestures.Psi:
+                return psi;
+            case KinectGestures.Gestures.Jump:
+                return jump;
+            case KinectGestures.Gestures.Wave:
+                return wave;
+            default:
+                return false;
+        }
+    }
+
+    public bool IsJumpCoolingDown => IsJumpCD;
+    public int JumpCooldownCounter => jump_count;
+    public float SquatHoldTimeRemaining
+    {
+        get
+        {
+            if (!squat || lastSquatSignalTime < 0f)
+            {
+                return 0f;
+            }
+
+            return Mathf.Max(0f, squatHoldGraceSeconds - (Time.realtimeSinceStartup - lastSquatSignalTime));
         }
     }
 
@@ -77,13 +141,6 @@ public class PlayerGestureListener : MonoBehaviour, KinectGestures.GestureListen
         if (squat)
         {
             IsJumpCD = true;
-            if (squat_count < 0)
-            {
-                squat = false;
-                squat_count = 30;
-                return false;
-            }
-
             return true;
         }
         return false;
@@ -148,7 +205,10 @@ public class PlayerGestureListener : MonoBehaviour, KinectGestures.GestureListen
         {
             jump = false;
             if (!IsJumpCD)
+            {
+                IsJumpCD = true;
                 return true;
+            }
         }
         return false;
     }
@@ -216,6 +276,8 @@ public class PlayerGestureListener : MonoBehaviour, KinectGestures.GestureListen
         if (!manager || (userId != manager.GetPrimaryUserID()))
             return;
 
+        SetGestureProgress(gesture, progress);
+
         if ((gesture == KinectGestures.Gestures.ZoomOut || gesture == KinectGestures.Gestures.ZoomIn) && progress > 0.5f)
         {
             if (gestureInfo != null)
@@ -256,6 +318,23 @@ public class PlayerGestureListener : MonoBehaviour, KinectGestures.GestureListen
                 wave = true;
                 progressDisplayed = true;
                 progressGestureTime = Time.realtimeSinceStartup;
+            }
+        }
+        else if (gesture == KinectGestures.Gestures.Squat && progress > 0.3f)
+        {
+            squat = true;
+            lastSquatSignalTime = Time.realtimeSinceStartup;
+        }
+        else if (gesture == KinectGestures.Gestures.Jump)
+        {
+            if (progress >= 0.65f && lastJumpStrength < 0.65f)
+            {
+                jump = true;
+            }
+            lastJumpStrength = progress;
+            if (progress < 0.2f)
+            {
+                lastJumpStrength = 0f;
             }
         }
     }
@@ -303,11 +382,14 @@ public class PlayerGestureListener : MonoBehaviour, KinectGestures.GestureListen
         else if (gesture == KinectGestures.Gestures.Squat)
         {
             squat = true;
+            lastSquatSignalTime = Time.realtimeSinceStartup;
         }
         else if (gesture == KinectGestures.Gestures.Jump)
         {
             jump = true;
         }
+
+        SetGestureProgress(gesture, 1f);
 
         return true;
     }
@@ -339,6 +421,14 @@ public class PlayerGestureListener : MonoBehaviour, KinectGestures.GestureListen
             }
         }
 
+        if (gesture == KinectGestures.Gestures.Squat)
+        {
+            squat = false;
+            lastSquatSignalTime = -1f;
+        }
+
+        SetGestureProgress(gesture, 0f);
+
         return true;
     }
 
@@ -357,9 +447,13 @@ public class PlayerGestureListener : MonoBehaviour, KinectGestures.GestureListen
 
             Debug.Log("Forced progress to end.");
         }
-        if (squat)
+        if (squat && lastSquatSignalTime >= 0f)
         {
-            squat_count--;
+            if ((Time.realtimeSinceStartup - lastSquatSignalTime) > squatHoldGraceSeconds)
+            {
+                squat = false;
+                lastSquatSignalTime = -1f;
+            }
         }
         if (IsJumpCD && !squat)
         {
@@ -369,6 +463,57 @@ public class PlayerGestureListener : MonoBehaviour, KinectGestures.GestureListen
         {
             jump_count = 10;
             IsJumpCD = false;
+        }
+
+        DecayGestureProgress();
+    }
+
+    private void SetGestureProgress(KinectGestures.Gestures gesture, float progressValue)
+    {
+        float clamped = Mathf.Clamp01(progressValue);
+        if (clamped <= 0f)
+        {
+            if (gestureProgress.ContainsKey(gesture))
+            {
+                gestureProgress.Remove(gesture);
+                gestureProgressTimestamp.Remove(gesture);
+            }
+            return;
+        }
+
+        gestureProgress[gesture] = clamped;
+        gestureProgressTimestamp[gesture] = Time.realtimeSinceStartup;
+    }
+
+    private void DecayGestureProgress()
+    {
+        if (gestureProgress.Count == 0)
+        {
+            return;
+        }
+
+        var tempKeys = new List<KinectGestures.Gestures>(gestureProgress.Keys);
+        foreach (var gesture in tempKeys)
+        {
+            if (!gestureProgressTimestamp.TryGetValue(gesture, out float timestamp))
+            {
+                continue;
+            }
+
+            float age = Time.realtimeSinceStartup - timestamp;
+            if (age > gestureProgressHoldSeconds)
+            {
+                float newValue = Mathf.MoveTowards(gestureProgress[gesture], 0f, Time.deltaTime);
+                if (newValue <= 0.001f)
+                {
+                    gestureProgress.Remove(gesture);
+                    gestureProgressTimestamp.Remove(gesture);
+                }
+                else
+                {
+                    gestureProgress[gesture] = newValue;
+                }
+            }
         }
     }
 

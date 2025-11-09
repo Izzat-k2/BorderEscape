@@ -10,13 +10,18 @@ public class GameController : MonoBehaviour
     private GameObject restartMenu;
 
     private TrackController trackCtrl;
+    private RuntimeSpeedController runtimeSpeedCtrl;
+    private PlayerController playerController;
 
     private PlayerGestureListener gestureListener;
     private bool isPause = false;
     private bool isRestart = false;
+    private bool isKinectGateActive = false;
     private void Awake()
     {
         trackCtrl = GameObject.Find("TrackController").GetComponent<TrackController>();
+        runtimeSpeedCtrl = RuntimeSpeedController.Instance ?? FindObjectOfType<RuntimeSpeedController>();
+        playerController = FindObjectOfType<PlayerController>();
 
         pausedMenu = GameObject.Find("PausedMenu");
         pausedMenu.SetActive(false);
@@ -34,16 +39,24 @@ public class GameController : MonoBehaviour
     void Update()
     {
         if (!gestureListener)
-            return;
+        {
+            gestureListener = PlayerGestureListener.Instance;
+            if (!gestureListener)
+                return;
+        }
 
-        if (gestureListener.IsWave())
-        {           
-            if(isRestart)
+        if (isRestart)
+        {
+            if (gestureListener.IsJump())
             {
                 Restart();
             }
-
+            return;
         }
+
+        if (HandleKinectPresenceGate())
+            return;
+
         if (gestureListener.IsSwipeUp())
         {
             if (!isPause)
@@ -85,7 +98,7 @@ public class GameController : MonoBehaviour
     public void Continue()
     {
         isPause = false;
-        Time.timeScale = 1;
+        ApplyRuntimeGameSpeed();
 
         trackCtrl.Continue();
 
@@ -96,12 +109,76 @@ public class GameController : MonoBehaviour
     public void Restart() {
         isRestart = false;
 
-        SceneManager.LoadScene("main", LoadSceneMode.Single);
+        if (restartMenu != null)
+        {
+            restartMenu.SetActive(false);
+        }
 
-        Time.timeScale = 1;
+        var currentScene = SceneManager.GetActiveScene();
+        string sceneName = string.IsNullOrEmpty(currentScene.name) ? "main" : currentScene.name;
+        SceneManager.LoadScene(sceneName, LoadSceneMode.Single);
+
+        ApplyRuntimeGameSpeed();
     }
     //退出游戏
     public void Exit() {
         Application.Quit();
+    }
+
+    private void ApplyRuntimeGameSpeed()
+    {
+        if (runtimeSpeedCtrl == null)
+        {
+            runtimeSpeedCtrl = RuntimeSpeedController.Instance ?? FindObjectOfType<RuntimeSpeedController>();
+        }
+
+        if (runtimeSpeedCtrl != null)
+        {
+            runtimeSpeedCtrl.ApplyGameSpeed(force: true);
+        }
+        else
+        {
+            Time.timeScale = 1f;
+        }
+    }
+
+    private bool HandleKinectPresenceGate()
+    {
+        if (playerController == null || !playerController.IsUsingKinectInput)
+        {
+            if (isKinectGateActive)
+            {
+                isKinectGateActive = false;
+                ApplyRuntimeGameSpeed();
+                trackCtrl.Continue();
+            }
+
+            return false;
+        }
+
+        KinectManager km = KinectManager.Instance;
+        bool userDetected = km && km.IsInitialized() && km.IsUserDetected();
+
+        if (userDetected)
+        {
+            if (isKinectGateActive)
+            {
+                isKinectGateActive = false;
+                ApplyRuntimeGameSpeed();
+                trackCtrl.Continue();
+            }
+
+            return false;
+        }
+
+        if (!isKinectGateActive)
+        {
+            isKinectGateActive = true;
+            trackCtrl.Stop();
+            Time.timeScale = 0f;
+            Debug.Log("Waiting for Kinect body before starting gameplay.");
+        }
+
+        return true;
     }
 }

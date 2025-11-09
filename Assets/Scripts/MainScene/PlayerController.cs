@@ -20,6 +20,7 @@ public class PlayerController : MonoBehaviour
     private bool grouded;
     private bool hasChangedPosition;
     private float target;
+    private const float laneArrivalThreshold = 0.1f;
 
     public Animator animator;
     private Transform foot;
@@ -31,6 +32,20 @@ public class PlayerController : MonoBehaviour
     private CapsuleCollider SquatCollider;
 
     private bool arrived;
+    public bool IsGrounded => grouded;
+    public bool ArrivedOnTrack => arrived;
+    public bool HasPendingTrackChange => hasChangedPosition;
+    public float TargetTrackPosition => target;
+    public float LaneArrivalThreshold => laneArrivalThreshold;
+    public float DistanceToTarget => Mathf.Abs(transform.position.z - target);
+    public bool IsUsingKinectInput => useKinectInput;
+    public float LastHorizontalInput { get; private set; }
+    public float LastVerticalInput { get; private set; }
+    [Header("Squat Tuning")]
+    public float squatReleaseGrace = 0.25f;
+    private float squatReleaseTimer;
+    private bool isSquatActive;
+    public bool IsSquatting => isSquatActive;
 
     private void Awake()
     {
@@ -62,10 +77,13 @@ public class PlayerController : MonoBehaviour
 
     void Update()
     {
+        LastHorizontalInput = 0f;
+        LastVerticalInput = 0f;
+
         //set animator state
         animator.SetBool("Grounded", grouded);
         //check if in target track
-        arrived = Mathf.Abs(transform.position.z - target) < 0.1;
+        arrived = Mathf.Abs(transform.position.z - target) < laneArrivalThreshold;
 
         //use kinect input
         if (useKinectInput)
@@ -98,6 +116,7 @@ public class PlayerController : MonoBehaviour
         else
         {
             float input = Input.GetAxis("Horizontal");
+            LastHorizontalInput = input;
 
             if (input != 0 && !hasChangedPosition && arrived)
             {
@@ -132,42 +151,37 @@ public class PlayerController : MonoBehaviour
         //player can jump or squat if he is in ground and at target tarck, 
         if (grouded && arrived)
         {
+            bool squatRequested = false;
+
             if (useKinectInput)
             {
                 if (gestureListener.IsJump())
                 {
-                    body.velocity = new Vector3(0, jumpForce, 0);
+                    body.linearVelocity = new Vector3(0, jumpForce, 0);
                     GetComponent<AudioSource>().Play();
                 }
-                if (gestureListener.IsSquat())
-                {
-                    Squat();
-                }
-                else
-                {
-                    RunCollider.isTrigger = true;
-                    SquatCollider.isTrigger = false;
-                }
+
+                squatRequested = gestureListener.IsSquat();
             }
             else
             {
                 if (Input.GetButton("Jump"))
                 {
-                    body.velocity = new Vector3(0, jumpForce, 0);
+                    body.linearVelocity = new Vector3(0, jumpForce, 0);
                     GetComponent<AudioSource>().Play();
                 }
 
-                if (Input.GetAxis("Vertical") < 0)
-                {
-                    Squat();
-                }
-                else
-                {
-                    RunCollider.isTrigger = true;
-                    SquatCollider.isTrigger = false;
-                }
+                float verticalInput = Input.GetAxis("Vertical");
+                LastVerticalInput = verticalInput;
+                squatRequested = verticalInput < 0;
             }
 
+            UpdateSquatState(squatRequested);
+        }
+        else
+        {
+            // allow grace timer to wind down even if airborne or off-track
+            UpdateSquatState(false);
         }
 
     }
@@ -182,11 +196,51 @@ public class PlayerController : MonoBehaviour
     }
     public void Squat()
     {
-        RunCollider.isTrigger = false;
-        SquatCollider.isTrigger = true;
-        animator.Play("SLIDE00");
+        squatReleaseTimer = squatReleaseGrace;
+        bool playAnim = !isSquatActive;
+        ApplySquatColliders(playAnim);
+        isSquatActive = true;
     }
 
+
+    private void UpdateSquatState(bool squatRequested)
+    {
+        if (squatRequested)
+        {
+            squatReleaseTimer = squatReleaseGrace;
+            ApplySquatColliders(!isSquatActive);
+            isSquatActive = true;
+            return;
+        }
+
+        if (squatReleaseTimer > 0f)
+        {
+            squatReleaseTimer -= Time.fixedDeltaTime;
+            ApplySquatColliders(!isSquatActive);
+            isSquatActive = true;
+        }
+        else if (isSquatActive)
+        {
+            ApplyRunColliders();
+            isSquatActive = false;
+        }
+    }
+
+    private void ApplySquatColliders(bool playAnimation)
+    {
+        RunCollider.isTrigger = false;
+        SquatCollider.isTrigger = true;
+        if (playAnimation)
+        {
+            animator.Play("SLIDE00");
+        }
+    }
+
+    private void ApplyRunColliders()
+    {
+        RunCollider.isTrigger = true;
+        SquatCollider.isTrigger = false;
+    }
 
     private void OnTriggerEnter(Collider other)
     {
@@ -196,5 +250,12 @@ public class PlayerController : MonoBehaviour
             Death();
             gameCtrl.Gameover();
         }
+    }
+
+    public void SetInputMode(bool useKinect)
+    {
+        useKinectInput = useKinect;
+        PlayerPrefs.SetInt("mode", useKinect ? 0 : 1);
+        PlayerPrefs.Save();
     }
 }
